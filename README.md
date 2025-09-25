@@ -5,5 +5,5 @@
 
 4 Piece Cheese Knives Set with Wooden Handle, Mini Steel Stainless Cheese knife set for Charcuterie and Cheese spread, Perfect for Cheese Slicer and Butter Cutter
 
-![Knife gloves](cheese-knife-gloves/Knife-gloves.jpg)
+<img src="cheese-knife-gloves/Knife-gloves.jpg" alt="Knife gloves" width="420" />
 
